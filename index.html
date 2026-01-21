@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Campri-Confección Textil</title>
+        
+        <!-- Tailwind CSS -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+        
+        <!-- CSS Personalizado -->
+        <link rel="stylesheet" href="public/assets/css/style.css">
+        
+        <!-- Tailwind Config -->
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        colors: {
+                            primary: '#FE0002',
+                            dark: '#000000',
+                            light: '#FFFFFF',
+                            gray: '#97989A'
+                        },
+                        fontFamily: {
+                            'poppins': ['Poppins', 'sans-serif']
+                        }
+                    }
+                }
+            }
+        </script>
+    </head>
+    <body class="font-poppins bg-white">
+        
+        <!-- Navbar -->
+        <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+            <div class="container mx-auto px-6 py-4">
+                <div class="flex items-center justify-between">
+                    <!-- Logo -->
+                    <div class="flex items-center space-x-3">
+                        <div class="logo-container">
+                            <img src="public/assets/img/logo.png" alt="" class="w-12 h-12 object-contain">
+                        </div>
+                        <span class="text-2xl font-bold text-white">CAM<span class="text-primary">PRI</span></span>
+                    </div>
+                    
+                    <!-- Menu Desktop -->
+                    <div class="hidden md:flex items-center space-x-8">
+                        <a href="#inicio" class="nav-link text-white hover:text-primary transition">Inicio</a>
+                        <a href="#servicios" class="nav-link text-white hover:text-primary transition">Servicios</a>
+                        <a href="#productos" class="nav-link text-white hover:text-primary transition">Productos</a>
+                        <a href="#nosotros" class="nav-link text-white hover:text-primary transition">Nosotros</a>
+                        <a href="public/pedido.html" class="btn-primary">
+                            <i class="fas fa-shopping-cart mr-2"></i>Hacer Pedido
+                        </a>
+                    </div>
+                    
+                    <!-- Menu Mobile Toggle -->
+                    <button class="md:hidden text-white text-2xl" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+                
+                <!-- Menu Mobile -->
+                <div class="mobile-menu hidden md:hidden mt-4" id="mobile-menu">
+                    <a href="#inicio" class="block py-2 text-white hover:text-primary transition">Inicio</a>
+                    <a href="#servicios" class="block py-2 text-white hover:text-primary transition">Servicios</a>
+                    <a href="#productos" class="block py-2 text-white hover:text-primary transition">Productos</a>
+                    <a href="#nosotros" class="block py-2 text-white hover:text-primary transition">Nosotros</a>
+                    <a href="pedido.html" class="block py-2 text-primary hover:text-white transition">Hacer Pedido</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section relative overflow-hidden">
+            <div class="hero-bg"></div>
+            <div class="container mx-auto px-6 py-32 relative z-10">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="text-content fade-in-up">
+                        <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                            Confección Textil <strong class="text-primary">Huancayo</strong>
+                        </h1>
+                        <p class="text-xl text-gray-300 mb-8">
+                            Especializados en casacas promocionales, uniformes institucionales y busos deportivos de alta calidad.
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="public/pedido.html" class="btn-primary-large">
+                                <i class="fas fa-clipboard-list mr-2"></i>Solicitar Cotización
+                            </a>
+                            <a href="#productos" class="btn-secondary-large">
+                                <i class="fas fa-eye mr-2"></i>Ver Productos
+                            </a>
+                        </div>
+                        
+                        <!-- Stats -->
+                        <div class="grid grid-cols-3 gap-6 mt-12">
+                            <div class="stat-card">
+                                <h3 class="text-3xl font-bold text-primary">500+</h3>
+                                <p class="text-gray">Pedidos Completados</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3 class="text-3xl font-bold text-primary">98%</h3>
+                                <p class="text-gray">Satisfacción</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3 class="text-3xl font-bold text-primary">15+</h3>
+                                <p class="text-gray">Años Experiencia</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hero Image/Card -->
+                    <div class="hero-card-container fade-in-right">
+                        <div class="floating-card">
+                            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800" alt="Productos Textiles" class="rounded-lg shadow-2xl">
+                            <div class="floating-badge">
+                                <i class="fas fa-check-circle text-green-500 text-2xl"></i>
+                                <span class="ml-2">Calidad Garantizada</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Servicios Section -->
+        <section id="servicios" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-4xl font-bold text-dark mb-4">Nuestros <span class="text-primary">Servicios</span></h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                        Ofrecemos soluciones integrales de confección textil adaptadas a tus necesidades
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Servicio 1 -->
+                    <div class="service-card fade-in-up" style="animation-delay: 0.1s">
+                        <div class="card-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark mb-3">Diseño Personalizado</h3>
+                        <p class="text-gray-600 mb-6">
+                            Creamos diseños únicos adaptados a tu marca e identidad corporativa.
+                        </p>
+                        <ul class="space-y-2 text-left">
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Asesoría en diseño
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Mockups digitales
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Ajustes ilimitados
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Servicio 2 -->
+                    <div class="service-card fade-in-up" style="animation-delay: 0.2s">
+                        <div class="card-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark mb-3">Confección Premium</h3>
+                        <p class="text-gray-600 mb-6">
+                            Producción con los mejores materiales y técnicas de confección.
+                        </p>
+                        <ul class="space-y-2 text-left">
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Telas de calidad
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Acabados perfectos
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Control de calidad
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Servicio 3 -->
+                    <div class="service-card fade-in-up" style="animation-delay: 0.3s">
+                        <div class="card-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark mb-3">Entrega Garantizada</h3>
+                        <p class="text-gray-600 mb-6">
+                            Cumplimiento en tiempo y forma de todos nuestros pedidos.
+                        </p>
+                        <ul class="space-y-2 text-left">
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Entregas puntuales
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Seguimiento del pedido
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <i class="fas fa-check text-primary mr-2"></i>
+                                Empaque profesional
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos Section -->
+        <section id="productos" class="py-20 bg-dark text-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-4xl font-bold mb-4">Nuestros <span class="text-primary">Productos</span></h2>
+                    <p class="text-xl text-gray max-w-2xl mx-auto">
+                        Amplio catálogo de productos textiles para todo tipo de necesidades
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Producto 1 -->
+                    <div class="product-card fade-in-up" style="animation-delay: 0.1s">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500" alt="Casacas Promocionales">
+                            <div class="product-overlay">
+                                <a href="public/pedido.html" class="btn-small">Pedir Ahora</a>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Casacas Promocionales</h3>
+                            <p class="text-gray mb-4">Perfectas para eventos y marketing</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold">Desde S/. 45</span>
+                                <i class="fas fa-arrow-right text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Producto 2 -->
+                    <div class="product-card fade-in-up" style="animation-delay: 0.2s">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500" alt="Uniformes Institucionales">
+                            <div class="product-overlay">
+                                <a href="public/pedido.html" class="btn-small">Pedir Ahora</a>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Uniformes Institucionales</h3>
+                            <p class="text-gray mb-4">Profesionales y duraderos</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold">Desde S/. 55</span>
+                                <i class="fas fa-arrow-right text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Producto 3 -->
+                    <div class="product-card fade-in-up" style="animation-delay: 0.3s">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500" alt="Busos Deportivos">
+                            <div class="product-overlay">
+                                <a href="public/pedido.html" class="btn-small">Pedir Ahora</a>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Busos Deportivos</h3>
+                            <p class="text-gray mb-4">Comodidad y estilo</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold">Desde S/. 40</span>
+                                <i class="fas fa-arrow-right text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Producto 4 -->
+                    <div class="product-card fade-in-up" style="animation-delay: 0.4s">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="Polos Personalizados">
+                            <div class="product-overlay">
+                                <a href="public/pedido.html" class="btn-small">Pedir Ahora</a>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Polos Personalizados</h3>
+                            <p class="text-gray mb-4">Variedad de estilos</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold">Desde S/. 25</span>
+                                <i class="fas fa-arrow-right text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nosotros Section -->
+        <section id="nosotros" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in-left">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800" alt="Nosotros" class="rounded-lg shadow-xl">
+                    </div>
+                    <div class="fade-in-right">
+                        <h2 class="text-4xl font-bold text-dark mb-6">
+                            ¿Por qué elegirnos?
+                        </h2>
+                        <p class="text-gray-600 text-lg mb-6">
+                            Con más de 15 años de experiencia en el sector textil, nos especializamos en la confección de prendas de alta calidad para empresas, instituciones y eventos especiales.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-dark">Calidad Garantizada</h4>
+                                    <p class="text-gray-600">Utilizamos solo materiales premium</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-dark">Equipo Profesional</h4>
+                                    <p class="text-gray-600">Personal capacitado y experimentado</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-dark">Entrega Puntual</h4>
+                                    <p class="text-gray-600">Cumplimos con los plazos acordados</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section py-20">
+            <div class="container mx-auto px-6 text-center">
+                <div class="fade-in-up">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                        ¿Listo para tu próximo pedido?
+                    </h2>
+                    <p class="text-xl text-gray mb-8 max-w-2xl mx-auto">
+                        Solicita una cotización sin compromiso y descubre por qué somos la mejor opción
+                    </p>
+                    <a href="public/pedido.html" class="btn-primary-large inline-block">
+                        <i class="fas fa-paper-plane mr-2"></i>Solicitar Cotización Gratis
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-white py-12">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">TexStyle<span class="text-primary">Pro</span></h3>
+                        <p class="text-gray mb-4">
+                            Tu socio confiable en confección textil personalizada.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold mb-4 text-lg">Enlaces Rápidos</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#inicio" class="text-gray hover:text-primary transition">Inicio</a></li>
+                            <li><a href="#servicios" class="text-gray hover:text-primary transition">Servicios</a></li>
+                            <li><a href="#productos" class="text-gray hover:text-primary transition">Productos</a></li>
+                            <li><a href="#nosotros" class="text-gray hover:text-primary transition">Nosotros</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold mb-4 text-lg">Productos</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray hover:text-primary transition">Casacas</a></li>
+                            <li><a href="#" class="text-gray hover:text-primary transition">Uniformes</a></li>
+                            <li><a href="#" class="text-gray hover:text-primary transition">Busos</a></li>
+                            <li><a href="#" class="text-gray hover:text-primary transition">Polos</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold mb-4 text-lg">Contacto</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-start text-gray">
+                                <i class="fas fa-map-marker-alt mt-1 mr-2 text-primary"></i>
+                                <span>Lima, Perú</span>
+                            </li>
+                            <li class="flex items-center text-gray">
+                                <i class="fas fa-phone mr-2 text-primary"></i>
+                                <span>+51 999 999 999</span>
+                            </li>
+                            <li class="flex items-center text-gray">
+                                <i class="fas fa-envelope mr-2 text-primary"></i>
+                                <span>info@texstylepro.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="border-t border-gray-800 pt-8 text-center text-gray">
+                    <p>&copy; 2026 Capri. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JavaScript -->
+        <script>
+            // Navbar scroll effect
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all elements with animation classes
+            document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right, .service-card, .product-card').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        // Close mobile menu if open
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            // Counter animation for stats
+            function animateCounter(element, target, duration = 2000) {
+                let start = 0;
+                const increment = target / (duration / 16);
+                
+                const timer = setInterval(() => {
+                    start += increment;
+                    if (start >= target) {
+                        element.textContent = target + (element.textContent.includes('+') ? '+' : '%');
+                        clearInterval(timer);
+                    } else {
+                        element.textContent = Math.floor(start) + (element.textContent.includes('+') ? '+' : '%');
+                    }
+                }, 16);
+            }
+
+            // Trigger counter animation when stats are visible
+            const statsObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const statCards = entry.target.querySelectorAll('.stat-card h3');
+                        statCards.forEach((stat, index) => {
+                            const values = [500, 98, 15];
+                            setTimeout(() => {
+                                animateCounter(stat, values[index]);
+                            }, index * 200);
+                        });
+                        statsObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            const statsContainer = document.querySelector('.grid.grid-cols-3');
+            if (statsContainer) {
+                statsObserver.observe(statsContainer);
+            }
+        </script>
+    </body>
+</html>
